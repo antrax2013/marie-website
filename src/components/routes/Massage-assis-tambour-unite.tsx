@@ -268,7 +268,7 @@ const MassageAssisTambourUnite = () => {
 				</div>
 				<ParagraphSeparator />
 				<div className='massage-assis-tambour-unite-prices-container'>
-					<h3>Tarifs 2026 du soin duo massage du dos assis - Tambour Unité </h3>
+					<h3>Tarifs 2027 du soin duo massage du dos assis - Tambour Unité </h3>
 					<div className='massage-assis-tambour-unite-prices-content'>
 						<div className='massage-assis-tambour-unite-prices-image-content'>
 							<p>À Plaisir (78), Atelier Flofa Art & Vibration</p>

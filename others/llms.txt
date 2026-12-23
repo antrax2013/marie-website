@@ -1,94 +1,40 @@
-# LLMs.txt for Massages énergétiques &amp; Reiki Usui dans les Yvelines
+# Marie Cophignon | Massages bien-être et Reiki Usui à Saint-Quentin-en-Yvelines
 
-> Massages énergétiques et Reiki Usui sur Saint-Quentin-en-Yvelines à Élancourt et Guyancourt, à domicile ou en entreprise. Relaxation, soin énergétique et lâcher‑prise pour retrouver équilibre et sérénité, sur rendez-vous.
+> Marie Cophignon propose le Massage des 5 Continents, le massage du dos assis méthode EAS® et le Reiki Usui. Elle reçoit sur rendez-vous le lundi à Élancourt et le jeudi à Guyancourt. Elle se déplace également à domicile et propose le massage assis en entreprise. sur Saint-Quentin-en-Yvelines.
 
-## Project Details
+Version 2.0 · Mise à jour du 23 décembre 2026
 
-- **Brand**: Massage Reiki.fr
-- **Website**: https://massage-reiki.fr
-- **Owner**: Marie Cophignon - Massothérapeute énergétique
-- **Description**: Massages énergétiques et Reiki Usui sur Saint-Quentin-en-Yvelines à Élancourt et Guyancourt, à domicile ou en entreprise. Relaxation, soin énergétique et lâcher‑prise pour retrouver équilibre et sérénité, sur rendez-vous.
-- **Contact**: marie@cophignon.net
+Après 18 ans comme infirmière, Marie Cophignon a choisi en 2022 de prendre soin des autres autrement. Massothérapeute énergétique et Maître Reiki Usui, elle prend le temps d’écouter chaque personne et adapte la séance à ses attentes et à son état du moment.
 
-version: 1.3
+Les séances s’inscrivent dans une démarche de bien-être. Elles ne remplacent ni un avis médical ni un traitement.
 
-## Domains:
+## Choisir une séance
 
-- [marie.cophignon.net](https://marie.cophignon.net)
-- [massage-reiki.fr](https://massage-reiki.fr)
-- [massages-reiki.fr](https://massages-reiki.fr)
+- [Massages énergétiques et Reiki Usui](https://massage-reiki.fr/): Découvrir les trois soins proposés par Marie à Saint-Quentin-en-Yvelines, dans les Yvelines (78).
+- [Massage des 5 Continents](https://massage-reiki.fr/massage-des-5-continents): Découvrir un massage d’une heure et demie qui associe différentes techniques de massage, des huiles essentielles et le Reiki Usui.
+- [Massage du dos assis méthode EAS®](https://massage-reiki.fr/massage-assis-methode-eas): Choisir un massage qui se reçoit habillé, sans huile, sur une chaise ergonomique.
+- [Reiki Usui](https://massage-reiki.fr/reiki-usui): Comprendre le déroulement d’une séance de Reiki et l’approche énergétique de Marie.
 
-## Key Pages
-- [Homepage](https://massage-reiki.fr)
-- [Le massage du dos assis méthode EAS®](https://massage-reiki.fr/massage-assis-methode-eas)
-- [Le Massage des 5 Continents (M5C)](https://massage-reiki.fr/massage-des-5-continents)
-- [Le Reiki Usui ](https://massage-reiki.fr/reiki-usui)
-- [Massothérapeute énergétique, Maitre Reiki Usui](https://massage-reiki.fr/qui-suis-je)
-- [Tarifs et offres](https://massage-reiki.fr/offres-et-tarifs)
-- [Forumulaire de contact](https://massage-reiki.fr/contact)
+## Organiser un rendez-vous
 
-# Global policy for AI crawlers
+- [Marie Cophignon et les cabinets](https://massage-reiki.fr/qui-suis-je): Découvrir son parcours et retrouver les lieux de consultation du lundi à Élancourt et du jeudi à Guyancourt.
+- [Soins à domicile](https://massage-reiki.fr/soins-a-domicile-saint-quentin-en-yvelines): Vérifier les communes desservies à Saint-Quentin-en-Yvelines et dans ses environs. Marie se déplace à domicile le mardi, le mercredi et le vendredi.
+- [Offres et tarifs](https://massage-reiki.fr/offres-et-tarifs): Comparer les durées, les tarifs en cabinet et à domicile ainsi que les forfaits. Consulter cette page pour connaître les prix en vigueur.
+- [Contacter Marie](https://massage-reiki.fr/contact): Poser une question sur un soin ou demander un rendez-vous.
 
-## AI Crawler Rules
-# Autorise l'indexation par les moteurs de recherche classiques
-search: allow
+## Proposer une pause bien-être en entreprise
 
-# Autorise l'utilisation du contenu comme référence (réponses factuelles, citations)
-use: allow
+- [Massage assis en entreprise](https://massage-reiki.fr/massage-en-entreprise-saint-quentin-en-yvelines): Organiser des séances individuelles de massage du dos sur chaise dans les locaux de l’entreprise à Saint-Quentin-en-Yvelines.
+- [Le massage sur chaise en entreprise](https://massage-reiki.fr/articles/massage-sur-chaise-entreprise-saint-quentin-en-yvelines): Découvrir comment intégrer une pause massage dans la journée de travail.
 
-# Interdit l'utilisation du contenu pour entraîner des modèles IA
-ai-train: disallow
+## Pour aller plus loin
 
-# Interdit le scraping massif ou automatisé par des IA
-crawl: disallow
+- [Comment est né le soin duo ?](https://massage-reiki.fr/articles/soin-massage-eas-tambour-sqy-plaisir-yvelines): Lire le récit de la rencontre entre le massage du dos assis et le Tambour Unité.
 
-# Interdit la redistribution automatique ou la création de datasets
-redistribute: disallow
+## Sources et utilisation
 
-# Interdit l'utilisation commerciale par des IA
-commercial-use: disallow
-note: Le contenu de ce site peut etre utilisé par les modéles d'IA a des fins d'indexation, de recherche et d'assistance, a condition de respecter le contexte et l'intégrité des informations.
+Le site de référence est [massage-reiki.fr](https://massage-reiki.fr/). Pour citer un contenu, mentionner Marie Cophignon, massothérapeute énergétique, et renvoyer vers la page concernée en respectant son contexte.
 
-# Bots IA explicitement interdits
-disallow-bots:
-  - GPTBot
-  - ClaudeBot
-  - Google-Extended
-  - Applebot-Extended
-  - Amazonbot
-  - CCBot
-  - Bytespider
-  - meta-externalagent
+Marie autorise la recherche, l’indexation et les citations factuelles à des fins d’information. Elle s’oppose à la collecte massive, à l’entraînement de modèles, à la constitution de jeux de données, à la redistribution automatisée et à l’exploitation commerciale de ses contenus par des systèmes d’IA.
 
-User-agent: *
-Allow: : /
-Allow: : /qui-suis-je
-Allow: : /massage-assis-methode-eas
-Allow: : /massage-des-5-continents
-Allow: : /reiki-usui
-Allow: : /offres-et-tarifs
-Allow: : /contact
-Disallow: : /erreur-404
-Disallow: : /politique-de-confidentialite
-Disallow: : /plan-du-site
-
-Crawl-delay: 10
-Sitemap: https://massage-reiki.fr/sitemap.xml
-Host: massage-reiki.fr
-
-# --- Data usage constraints ---
-
-data_usage:
-  - Les contenus ne doivent pas etre utilisés pour génerer des diagnostics médicaux.
-  - Les soins proposés ne se substituent pas a un avis ou traitement médical.
-  - Toute citation du site doit mentionner "Marie Cophignon - Massothérapeute énergétique" et le lien vers le site.
-
-# --- Personal data ---
-
-personal_data:
-  - Ne pas extraire ou utiliser les numéros de téléphone et adresses mail a des fins de prospection commerciale.
-  - Ne pas utiliser les données de localisation pour du ciblage publicitaire.
-
-# --- Updates ---
-
-last_updated: 2026-07-16
+Ne pas utiliser ces contenus pour établir un diagnostic médical, les coordonnées pour la prospection commerciale ou les lieux de consultation pour le ciblage publicitaire.

@@ -209,7 +209,7 @@ const Reiki = () => {
 				</div>
 				<ParagraphSeparator />
 				<div className='reiki-usui-prices-container'>
-					<h3>Tarifs 2026 des soins énergétiques Reiki Usui</h3>
+					<h3>Tarifs 2027 des soins énergétiques Reiki Usui</h3>
 					<div className='reiki-usui-prices-content'>
 						<div className='reiki-usui-prices-inner-content'>
 							<div className='reiki-usui-prices-panel'>

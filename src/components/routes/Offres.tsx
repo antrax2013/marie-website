@@ -105,7 +105,7 @@ const Offres = () => {
 				<ParagraphSeparator />
 				<div className='prices-header'>
 					<h2 className='center-secondary-title '>
-						Tarifs 2026 des soins & massages énergétiques
+						Tarifs 2027 des soins & massages énergétiques
 					</h2>
 					<div className='prices-content'>
 						<div>

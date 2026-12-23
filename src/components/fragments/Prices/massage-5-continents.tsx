@@ -31,7 +31,7 @@ export const PricesM5C = ({ title }: iPricesTable) => {
 						<tr>
 							<td>pack 12 soins</td>
 							<td>900,00 €</td>
-							<td>1050,00 €</td>
+							<td>960,00 €</td>
 						</tr>
 					</tbody>
 				</table>

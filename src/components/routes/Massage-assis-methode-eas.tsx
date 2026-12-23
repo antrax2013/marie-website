@@ -211,7 +211,7 @@ const MassageAssisMethodeEAS = () => {
 				</div>
 				<ParagraphSeparator />
 				<div className='massage-assis-eas-prices-container'>
-					<h3>Tarifs 2026 du massage assis méthode EAS®</h3>
+					<h3>Tarifs 2027 du massage assis méthode EAS®</h3>
 					<div className='massage-assis-eas-prices-content'>
 						<div className='massage-assis-eas-prices-image-content'>
 							<McImage
