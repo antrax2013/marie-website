@@ -1,0 +1,23 @@
+{
+	"@context": "https://schema.org",
+	"@graph": [
+		{
+			"@type": "BlogPosting",
+			"@id": "https://massage-reiki.fr/articles/massage-5-continents-hiver-guyancourt/#article",
+			"headline": "Massage des 5 Continents en hiver : une pause bien-être à Guyancourt",
+			"description": "Découvrez le Massage des 5 Continents à Guyancourt : cinq inspirations, des huiles et du Reiki pour vous accorder une pause bien-être en hiver.",
+			"mainEntityOfPage": "https://massage-reiki.fr/articles/massage-5-continents-hiver-guyancourt",
+			"inLanguage": "fr-FR",
+			"datePublished": "2026-12-06T21:00:00+02:00",
+			"author": {
+				"@id": "https://massage-reiki.fr/#person-marie"
+			},
+			"publisher": {
+				"@id": "https://massage-reiki.fr/#person-marie"
+			},
+			"about": {
+				"@id": "https://massage-reiki.fr/#service-m5c"
+			}
+		}
+	]
+}

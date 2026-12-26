@@ -13,6 +13,7 @@ import { BlogArticleReikiUsuiChien } from '../articles/soin-reiki-usui-chienne-e
 import { BlogArticleNaissanceSoinDuoMassageTambour } from '../articles/soin-eas-tambour';
 import { BlogArticleEasOuM5C } from '../articles/massage-eas-ou-mc5';
 import { BlogEvent20261122PortesOuvertesBlowball } from './20261122-portes-cabinet-blowball';
+import { BlogArticleM5cAlliePourLHiver } from '../articles/m5c-allie-pour-l-hiver';
 
 export const events = [
 	BlogEvent20250922EASPetitfils,
@@ -30,4 +31,5 @@ export const events = [
 	BlogArticleNaissanceSoinDuoMassageTambour,
 	BlogArticleEasOuM5C,
 	BlogEvent20261122PortesOuvertesBlowball,
+	BlogArticleM5cAlliePourLHiver,
 ];
