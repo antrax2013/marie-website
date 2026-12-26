@@ -89,10 +89,11 @@ const Accueil = () => {
 										prendre soin des autres autrement. Prendre le temps, être à
 										l'écoute et vous accompagner avec douceur et bienveillance
 										sont devenus le cœur de ma pratique.
-										<br />
-										Chaque séance est pensée comme une parenthèse régénérante,
-										adaptée à votre état physique, émotionnel et énergétique du
-										moment.
+										<br />À travers le Massage des 5 Continents, le massage du
+										dos assis méthode EAS® et le Reiki Usui, je vous invite à
+										vous accorder un moment pour vous, une parenthèse
+										régénérante adaptée à votre état physique, émotionnel et
+										énergétique du moment.
 									</p>
 								</div>
 								<div className='header-2-cta'>

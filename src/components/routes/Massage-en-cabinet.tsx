@@ -249,7 +249,7 @@ const MassageEnCabinet = () => {
 				</div>
 				<ParagraphSeparator />
 				<div className='massage-cinq-continents-prices-container'>
-					<h3>Tarifs 2026 du Massage des 5 Continents</h3>
+					<h3>Tarifs 2027 du Massage des 5 Continents</h3>
 					<div className='massage-cinq-continents-prices-content'>
 						<div className='massage-cinq-continents-prices-image-content'>
 							<McImage
